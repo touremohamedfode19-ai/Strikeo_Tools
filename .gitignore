@@ -1,0 +1,5 @@
+# Sortie de compilation locale
+/build/
+
+# OS
+.DS_Store
